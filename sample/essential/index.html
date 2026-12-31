@@ -66,7 +66,7 @@
     .areas{columns:3}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+.pic{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;border:1px solid #e1dccb}.badge{display:inline-block;background:#fff3c4;color:#4a3b00;border-radius:999px;font-size:.75rem;font-weight:700;padding:2px 8px;margin-bottom:8px}</style>
 </head>
 <body>
 <div class="preview" role="note"><strong>Sample website, Essential tier.</strong> A fictional business shown for demonstration. Phone, license and photos are made up.</div>
@@ -79,7 +79,7 @@
 </header>
 
 <main>
-  <div class="hero">
+  <div class="hero" style="background:linear-gradient(90deg,rgba(9,35,22,.94) 38%,rgba(9,35,22,.25)),url(assets/img-1.svg) center/cover">
     <div class="wrap">
       <h1>Plan it. <em>Build it.</em> Love it.</h1>
       <p>SAMPLE Greenfield Landscaping designs and builds landscapes for homeowners around Sample City and nearby towns, including landscape design and installation, patios and walkways, irrigation and lawns and planting.</p>
@@ -102,16 +102,16 @@
     </div>
   </section>
 
-  <section class="alt" id="work">
+  <section class="alt"><div class="wrap"><h2>About SAMPLE Owner</h2><p class="lead">Sample text: Alex Sample started this fictional company to help homeowners get a yard they enjoy using. Every project starts with a walk through the property and a conversation about how you live.</p></div></section><section class="alt" id="work">
     <div class="wrap">
       <h2>Recent work</h2>
       <p class="lead">Photos of our finished projects.</p>
-      <div class="photos"><div class="ph" role="img" aria-label="Placeholder for a project photo">Project photo goes here</div><div class="ph" role="img" aria-label="Placeholder for a project photo">Project photo goes here</div><div class="ph" role="img" aria-label="Placeholder for a project photo">Project photo goes here</div></div>
+      <div class="photos"><img class="pic" src="assets/img-1.svg" alt="Illustration of a sample landscape project"><img class="pic" src="assets/img-2.svg" alt="Illustration of a sample landscape project"><img class="pic" src="assets/img-3.svg" alt="Illustration of a sample landscape project"></div>
       </div>
     </div>
   </section>
 
-  <section id="how">
+  <section><div class="wrap"><h2>What customers say</h2><div class="grid"><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: the team listened to what we wanted and the new patio looks great.</p><p><b>Sample Customer A.</b>, Sample City</p></div><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: clear communication from the first call to the last day.</p><p><b>Sample Customer B.</b>, Example Heights</p></div><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: our yard went from bare dirt to a place the whole family uses.</p><p><b>Sample Customer C.</b>, Demo Valley</p></div></div></div></section><section id="how">
     <div class="wrap">
       <h2>How it works</h2>
       <ol class="steps">

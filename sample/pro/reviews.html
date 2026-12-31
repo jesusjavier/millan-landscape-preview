@@ -79,6 +79,9 @@
   details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
   summary{font-weight:700;cursor:pointer}
   details p{margin:10px 0 0;color:var(--muted)}
+  .pic{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;border:1px solid var(--line)}
+  figure{margin:0}figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
+  .badge{display:inline-block;background:#fff3c4;color:#4a3b00;border-radius:999px;font-size:.75rem;font-weight:700;padding:2px 8px;margin-bottom:8px}
   .photos6{display:grid;gap:12px;grid-template-columns:1fr 1fr}
   @media (min-width:700px){.photos6{grid-template-columns:repeat(3,1fr)}}
 </style>
@@ -94,7 +97,7 @@
 </header>
 <main>
 <div class="page-hero"><div class="wrap"><h1>Reviews</h1><p>What customers say.</p></div></div>
-<section><div class="wrap"><h2>Customer reviews</h2><p class="lead">Only real reviews, used with permission, will appear here.</p><div class="grid"><div class="card"><p><span class="todo">Sample content goes here</span></p></div><div class="card"><p><span class="todo">Sample content goes here</span></p></div><div class="card"><p><span class="todo">Sample content goes here</span></p></div></div></div></section><section id="quote"><div class="wrap"><h2>Request a quote</h2><p class="lead">Tell us about your project. We use this only to respond to your request.</p><form id="quote-form" novalidate>
+<section><div class="wrap"><h2>Customer reviews</h2><p class="lead">Only real reviews, used with permission, will appear here.</p><div class="grid"><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: the team listened to what we wanted and the new patio looks great.</p><p><b>Sample Customer A.</b>, Sample City</p></div><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: clear communication from the first call to the last day.</p><p><b>Sample Customer B.</b>, Example Heights</p></div><div class="card"><span class="badge">Sample review, fictional customer</span><p>Sample review: our yard went from bare dirt to a place the whole family uses.</p><p><b>Sample Customer C.</b>, Demo Valley</p></div></div></div></section><section id="quote"><div class="wrap"><h2>Request a quote</h2><p class="lead">Tell us about your project. We use this only to respond to your request.</p><form id="quote-form" novalidate>
         <div class="row">
           <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
           <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>

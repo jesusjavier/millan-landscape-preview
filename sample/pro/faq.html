@@ -79,6 +79,9 @@
   details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
   summary{font-weight:700;cursor:pointer}
   details p{margin:10px 0 0;color:var(--muted)}
+  .pic{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;border:1px solid var(--line)}
+  figure{margin:0}figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
+  .badge{display:inline-block;background:#fff3c4;color:#4a3b00;border-radius:999px;font-size:.75rem;font-weight:700;padding:2px 8px;margin-bottom:8px}
   .photos6{display:grid;gap:12px;grid-template-columns:1fr 1fr}
   @media (min-width:700px){.photos6{grid-template-columns:repeat(3,1fr)}}
 </style>
@@ -94,7 +97,7 @@
 </header>
 <main>
 <div class="page-hero"><div class="wrap"><h1>Common questions</h1><p>Quick answers before you call.</p></div></div>
-<section><div class="wrap"><h2>Common questions</h2><details><summary>What services do you offer?</summary><p>SAMPLE Greenfield Landscaping offers landscape design and installation, patios and walkways, irrigation and lawns and planting.</p></details><details><summary>Are you licensed?</summary><p>Yes. CSLB License #SAMPLE-000000, classification SAMPLE class.</p></details><details><summary>Where do you work?</summary><p>We work in Sample City, Example Heights, Demo Valley, Mockville and Placeholder Park. Larger projects may reach farther.</p></details><details><summary>How do I get a quote?</summary><p>Call us or send the quote form. We follow up to talk through your project, then send a quote for the work you want done.</p></details><details><summary>Do you charge for estimates?</summary><p><span class="todo">Sample content goes here</span></p></details><details><summary>Are you insured?</summary><p><span class="todo">Sample content goes here</span></p></details></div></section><section id="quote"><div class="wrap"><h2>Request a quote</h2><p class="lead">Tell us about your project. We use this only to respond to your request.</p><form id="quote-form" novalidate>
+<section><div class="wrap"><h2>Common questions</h2><details><summary>What services do you offer?</summary><p>SAMPLE Greenfield Landscaping offers landscape design and installation, patios and walkways, irrigation and lawns and planting.</p></details><details><summary>Are you licensed?</summary><p>Yes. CSLB License #SAMPLE-000000, classification SAMPLE class.</p></details><details><summary>Where do you work?</summary><p>We work in Sample City, Example Heights, Demo Valley, Mockville and Placeholder Park. Larger projects may reach farther.</p></details><details><summary>How do I get a quote?</summary><p>Call us or send the quote form. We follow up to talk through your project, then send a quote for the work you want done.</p></details><details><summary>Do you charge for estimates?</summary><p>Sample answer: estimates are free for projects in our service area.</p></details><details><summary>Are you insured?</summary><p>Sample answer: we carry sample liability coverage. A real business would state its actual coverage here.</p></details></div></section><section id="quote"><div class="wrap"><h2>Request a quote</h2><p class="lead">Tell us about your project. We use this only to respond to your request.</p><form id="quote-form" novalidate>
         <div class="row">
           <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
           <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
